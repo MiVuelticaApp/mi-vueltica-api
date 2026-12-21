@@ -76,6 +76,7 @@ Variables in `.env` (see `.env.example` for all of them):
 | `TEST_LOGIN_ENABLED`, `TEST_LOGIN_EMAIL`, `TEST_LOGIN_PASSWORD` | Store review login |
 | `EXPO_ACCESS_TOKEN`, `NEARBY_PUSH_ENABLED` | Push notifications |
 | `AI_MODERATION_API_KEY`, `AI_MODERATION_THRESHOLD` | AI pre-moderation |
+| `SENTRY_DSN` | Error reporting (Sentry): 5xx errors and uncaught exceptions, without headers or bodies. Empty = off |
 | `TRUST_PROXY` | Number of reverse proxies in front of the API |
 | `PRIVACY_VERSION`, `MIN_FRONTEND_VERSION` | Privacy notice version and minimum app version |
 

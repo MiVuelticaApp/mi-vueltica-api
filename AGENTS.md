@@ -91,7 +91,9 @@ Env vars (see `.env.example`):
   `GOOGLE_ANDROID_CLIENT_ID`, `GOOGLE_WEB_CLIENT_ID` for Google login (see "Auth"). `GOOGLE_CLIENT_ID` is no longer read.
 - **Optional**: `S3_BUCKET` (`mi-vueltica`), `S3_REGION` (`us-east-1`), `S3_FORCE_PATH_STYLE` (true),
   `UPLOAD_ORPHAN_GRACE_HOURS` (24), `APPLE_CLIENT_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (see "Account
-  deletion") and `TEST_LOGIN_ENABLED`, `TEST_LOGIN_EMAIL`, `TEST_LOGIN_PASSWORD` (see "Test login"), `PRIVACY_VERSION` (privacy notice version the test login records; default `2026-11-13`, see "Auth"), `EXPO_ACCESS_TOKEN` and `NEARBY_PUSH_ENABLED` (see "Push"), `AI_MODERATION_API_KEY` and `AI_MODERATION_THRESHOLD` (see "Submissions").
+  deletion") and `TEST_LOGIN_ENABLED`, `TEST_LOGIN_EMAIL`, `TEST_LOGIN_PASSWORD` (see "Test login"), `PRIVACY_VERSION` (privacy notice version the test login records; default `2026-11-13`, see "Auth"), `EXPO_ACCESS_TOKEN` and `NEARBY_PUSH_ENABLED` (see "Push"), `AI_MODERATION_API_KEY` and `AI_MODERATION_THRESHOLD` (see "Submissions"). `SENTRY_DSN` turns on error
+  reporting (`core/config/monitoring.ts`, imported first in `server.ts`): the error handler reports 5xx and unhandled
+  errors, Sentry itself uncaught exceptions; request headers, bodies, query strings, cookies and the user are stripped.
 
 ## Seed data
 
