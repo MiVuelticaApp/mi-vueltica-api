@@ -28,8 +28,9 @@ RUN npm ci --include=dev
 # Copy application code
 COPY . .
 
-# Generate prisma client
-RUN npx prisma generate
+# Generate prisma client. prisma.config.ts reads DATABASE_URL, which only exists at runtime; generate never
+# connects, so a placeholder is enough here (it is not kept in the image).
+RUN DATABASE_URL="mysql://build:build@localhost:3306/build" npx prisma generate
 
 # Build application
 RUN npm run build
