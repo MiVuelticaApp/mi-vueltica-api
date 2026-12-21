@@ -73,6 +73,8 @@ const ENV = {
   // Minimum supported frontend/app version. Required and validated as semver at boot so
   // a typo doesn't silently ship a broken version gate to clients.
   MIN_FRONTEND_VERSION: required("MIN_FRONTEND_VERSION"),
+  // Error reporting (Sentry, core/config/monitoring.ts). Optional: empty turns it off.
+  SENTRY_DSN: process.env.SENTRY_DSN?.trim() || "",
   // Public origin of this API (scheme + host [+ path prefix], no trailing slash). Uploaded files
   // are served at `${PUBLIC_API_URL}/api/v1/files/:id` and that absolute URL is what gets stored
   // in photo galleries. Required in production; defaults to localhost elsewhere.

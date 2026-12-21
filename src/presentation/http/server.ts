@@ -1,3 +1,5 @@
+// First import: error reporting must be set up before anything else runs.
+import "./core/config/monitoring";
 import app from "./app";
 import ENV from "./core/config/env";
 import { fileStorage, pushNotifier, uploadService } from "@/dependencyInjection/container";
